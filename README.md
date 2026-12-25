@@ -7,9 +7,13 @@ slowly make it nicer.
 
 ### bash
 git clone <thisapp>
+
 cd c3-edu-statistiken
+
 python3 -m venv .venv(.fish)
+
 . .venv/bin/activate
+
 pip install flask
 ###
 
