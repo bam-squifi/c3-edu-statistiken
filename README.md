@@ -5,18 +5,18 @@ and permissions, so in order to save time we will do it like this and
 slowly make it nicer.
 
 
-""" bash
+### bash
 git clone <thisapp>
 cd c3-edu-statistiken
 python3 -m venv .venv(.fish)
 . .venv/bin/activate
 pip install flask
-"""
+###
 
 ## Init the Database:
 
-""" bash
+### bash
 python sqlite_db_init.py
-"""
+###
 
 Prints success message upon successful completion
